@@ -1,28 +1,20 @@
 export type SiteConfig = typeof siteConfig;
 
 export const siteConfig = {
-  name: "Discount Time Machine Wholesale",
-  description:
-    "A great place to buy time machines at ridiculous prices! Obviously this is example text. Write a description of what your site is / what it does.",
+  name: "Brillance",
+  description: "AWESOME HOODIES",
   navItems: [
     {
       label: "Home",
       href: "/",
     },
     {
-      label: "Docs",
+      label: "Responses",
       href: "/docs",
     },
+
     {
-      label: "Pricing",
-      href: "/pricing",
-    },
-    {
-      label: "Blog",
-      href: "/blog",
-    },
-    {
-      label: "About",
+      label: "Best sellers",
       href: "/about",
     },
   ],

@@ -4,9 +4,9 @@ import { useState } from "react";
 import { Snippet } from "@heroui/snippet";
 import { Code } from "@heroui/code";
 import { Button } from "@heroui/button";
+import Link from "next/link";
 
 import { title, subtitle } from "@/components/primitives";
-import ConfettiButton from "@/components/confettiButton";
 
 export default function Home() {
   const [spinning, setSpinning] = useState(false);
@@ -19,17 +19,28 @@ export default function Home() {
   return (
     <section className="flex flex-col items-center justify-center gap-4 py-8 md:py-10">
       <div className="inline-block max-w-xl text-center justify-center">
-        <span className={title()}>Discount&nbsp;</span>
-        <span className={title({ color: "violet" })}>Time Machine&nbsp;</span>
+        <span className={title()}>&nbsp;</span>
+        <span className={title({ color: "pink" })}>
+          <span className="text-5xl">Brilliance Merch</span>
+          &nbsp;
+        </span>
         <br />
-        <span className={title()}>Wholesale</span>
+        <span className={title()} />
         <div className={subtitle({ class: "mt-4" })}>
-          A project template for YOU to make your own!
+          <span className="text-3xl">Brilliace For All!</span>
         </div>
       </div>
 
       <div className="flex gap-3">
-        <ConfettiButton />
+        <Button
+          as={Link}
+          color="secondary"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSfdu8tpsWd0tl8H_ijFOJsfvpf_99MvSn7yqJZ0FH0LlQkK5Q/viewform"
+          radius="full"
+          target="_blank"
+        >
+          Order Form
+        </Button>
 
         <div className={spinning ? "animate-spin" : ""}>
           <Button radius="full" variant="ghost" onPress={spinButton}>
