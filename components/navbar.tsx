@@ -30,7 +30,7 @@ export const Navbar = () => {
       <NavbarContent justify="start">
         <NavbarBrand>
           <NextLink className="text-sm font-semibold" href="/">
-            <Image alt="logo" src="" width={60} />
+            <Image alt="logo" src="logo.png" width={70} />
           </NextLink>
         </NavbarBrand>
       </NavbarContent>
